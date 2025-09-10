@@ -1,0 +1,19 @@
+[
+    {
+        "make":"Honda",
+        "userID":1
+    },
+    {
+        "make":"Skoda",
+        "userID":1
+    },
+    {
+        "make":"Winto",
+        "userID":2
+
+    },
+    {
+        "make":"Shipt",
+        "userID":2
+    }
+]
